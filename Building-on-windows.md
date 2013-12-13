@@ -78,6 +78,8 @@ work with any 5.3.x - 5.5.x version of php*
 
 ### Compile wxPHP
 
+*Note: Make sure to read the README_MSW for some compilation and linking fixes*
+
 1. Get wxPHP sources:
 		
         git clone git@github.com:wxphp/wxphp.git wxphp
@@ -85,8 +87,6 @@ work with any 5.3.x - 5.5.x version of php*
 2. Put the source code in the ext folder of your php build folder:
 	
         c:\php-sdk\php53dev\vc9\x86\php5.3.x\ext\wxphp
-		
-*Note: Make sure to read the README_MSW for some compilation and linking fixes*
 		
 3. Open the Windows SDK 6.1 CMD Shell and do the following:
 	
