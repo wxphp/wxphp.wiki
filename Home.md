@@ -7,7 +7,7 @@
 In order to contribute to the project or help make packages for different distributions or operating systems you need to know first how to compile wxPHP.
 
 * Building on Linux
-* Building on Windows
+* [Building on Windows](https://github.com/wxphp/wxphp/wiki/building-on-windows)
 * Building on Mac OSX
 
 ### Development
