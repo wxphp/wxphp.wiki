@@ -1,4 +1,4 @@
-## Install C/C++ compilers and autoconf tools
+### Install C/C++ compilers and autoconf tools
 	
 Ubuntu and Debian based distros:
 		
