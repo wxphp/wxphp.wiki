@@ -2,7 +2,7 @@
 	
 * Windows SDK 6.1
 * Visual C++ 2010 Express Edition
-* wxWidgets 2.9.4
+* wxWidgets 3.0.0
 * PHP5 Sources
 * wxPHP source code
 * Read the README_MSW
@@ -17,11 +17,11 @@
 	
   [2008 Express Edition](http://www.microsoft.com/visualstudio/en-us/products/2008-editions/express)
 	
-### Download and install wxWidgets 2.9.4
+### Download and install wxWidgets 3.0.0
 
 1. Checkout svn sources:
 	
-        svn checkout http://svn.wxwidgets.org/svn/wx/wxWidgets/tags/WX_2_9_4 wxWidgets
+        svn checkout http://svn.wxwidgets.org/svn/wx/wxWidgets/tags/WX_3_0_0 wxWidgets
 	
 2. Open Windows SDK 6.1 CMD Shell:
 		
@@ -32,8 +32,8 @@
 
 ### Download and Install PHP sources
 
-*NOTE: Compilation has been tested against PHP 5.3 and 5.4 it should 
-work with any 5.3.x - 5.4.x version of php*
+*NOTE: Compilation has been tested against PHP 5.3 and 5.5 it should 
+work with any 5.3.x - 5.5.x version of php*
 
 1. Download PHP 5:
 	
