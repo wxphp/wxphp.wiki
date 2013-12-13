@@ -1,4 +1,7 @@
 # (Work in progress, help appreciated)
+
+wxPHP is a binding to build cross-platform software with rich native GUI's using the combined power of the PHP language and the wxWidgets library.
+
 ### Using wxPHP
 
 * [Introduction](https://github.com/wxphp/wxphp/wiki/introduction) - Small tutorial on how to use wxPHP
