@@ -1,5 +1,3 @@
-## Building on Windows
-
 ### Requirements
 	
 * Windows SDK 6.1
@@ -69,7 +67,7 @@ work with any 5.3.x - 5.4.x version of php*
 		
 6. Extract the php source files and place them on:
 	
-  c:\php-sdk\php53dev\vc9\x86\php5.3.x
+        c:\php-sdk\php53dev\vc9\x86\php5.3.x
 		
 7. Then compile the sources to see if everything is working:
 	
@@ -86,7 +84,7 @@ work with any 5.3.x - 5.4.x version of php*
 	
 2. Put the source code in the ext folder of your php build folder:
 	
-  c:\php-sdk\php53dev\vc9\x86\php5.3.x\ext\wxphp
+        c:\php-sdk\php53dev\vc9\x86\php5.3.x\ext\wxphp
 		
 *Note: Make sure to read the README_MSW for some compilation and linking fixes*
 		
