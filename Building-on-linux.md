@@ -2,7 +2,7 @@
 	
 Ubuntu and Debian based distros:
 		
-        sudo apt-get install build-essential
+    sudo apt-get install build-essential
 
 ### Compile wxWidgets library and development packages
 
