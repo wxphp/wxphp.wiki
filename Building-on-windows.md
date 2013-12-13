@@ -13,9 +13,7 @@
 
 1. Windows SDK 6.1 download links:
 
-        [Web Setup](http://www.microsoft.com/download/en/details.aspx?displaylang=en&id=11310)			
-    or
-    [DVD ISO](http://www.microsoft.com/downloads/details.aspx?FamilyId=F26B1AA4-741A-433A-9BE5-FA919850BDBF&displaylang=en)
+  [Web Setup](http://www.microsoft.com/download/en/details.aspx?displaylang=en&id=11310) or [DVD ISO](http://www.microsoft.com/downloads/details.aspx?FamilyId=F26B1AA4-741A-433A-9BE5-FA919850BDBF&displaylang=en)
 		
 2. Visual Studio download link:
 	
