@@ -27,9 +27,12 @@ class mainFrame extends wxFrame
 
   function onAbout()
   {
-    $dlg = new wxMessageDialog($this,
-    "Welcome to wxPHP!!\nBased on wxWidgets 3.0.0\n\nThis is a minimal wxPHP sample!",
-    "About box...",wxICON_INFORMATION);
+    $dlg = new wxMessageDialog(
+        $this,
+        "Welcome to wxPHP!!\nBased on wxWidgets 3.0.0\n\nThis is a minimal wxPHP sample!",
+        "About box...",
+        wxICON_INFORMATION
+    );
 
     $dlg->ShowModal();
   }
