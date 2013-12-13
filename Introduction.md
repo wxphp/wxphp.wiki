@@ -1,5 +1,3 @@
-wxPHP is a binding to build cross-platform software with rich native GUI's using the combined power of the PHP language and the wxWidgets library.
-
 To use wxPHP you need to download a build for your operating system or compile the source as the building instructions describe.
 
 Once you have the wxPHP extension file place it on the ext directory of your PHP installation. To automatically load the extension each time php is run you can add the following lines into the php.ini file:
