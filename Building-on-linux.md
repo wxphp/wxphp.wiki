@@ -11,7 +11,7 @@ order to compile wxWidgets with wxWebView support you will need to have
 libwebkitgtk development files and library. On ubuntu and debian based 
 distros this could be done with:
 	
-        sudo apt-get install libwebkitgtk-dev
+    sudo apt-get install libwebkitgtk-dev
 
 Download wxWidgets tar file and uncompress it on your directory of 
 choice or svn checkout with:
@@ -20,28 +20,28 @@ choice or svn checkout with:
 file results on compilation errors under linux, since file line endings 
 are formatted for windows.
 	
-        svn checkout http://svn.wxwidgets.org/svn/wx/wxWidgets/tags/WX_2_9_4 wxWidgets
+    svn checkout http://svn.wxwidgets.org/svn/wx/wxWidgets/tags/WX_2_9_4 wxWidgets
 
 *NOTE: Currently we have tested with wxWidgets 3.0.0 version.*
 	
 On the console change to the wxWidgets directory and:
 	
-        ./configure --prefix=/opt/wxWidgets
-        make
-        sudo make install
+    ./configure --prefix=/opt/wxWidgets
+    make
+    sudo make install
 	
 ### Install php5 development packages 
 
 Ubuntu and Debian based distros:
 		
-        apt-get install php5-dev
+    apt-get install php5-dev
 	
 ### Configure and build the extension
 	
-        cd wxphp
-        phpize
-        ./configure --with-wxwidgets=/opt/wxWidgets
-        make
+    cd wxphp
+    phpize
+    ./configure --with-wxwidgets=/opt/wxWidgets
+    make
 	
 ### Installing the extension
 	
@@ -49,7 +49,7 @@ After make a file named wxwidgets.so will be generated on the modules
 directory. You can reduce the file size by stripping debugging symbols
 by using the strip utility:
 	
-        strip modules/wxwidgets.so
+    strip modules/wxwidgets.so
 		
 Then you can copy the resulting wxwidgets.so file on the modules 
 directory to the php extensions directory. PHP extensions directory 
@@ -58,17 +58,17 @@ directory is /usr/lib/php5/20090626/
 
 To automate the installation process just use:
 
-        sudo make install
+    sudo make install
 	
 If you want the wxWidget extension to be automatically loaded, add the
 following lines to your php.ini:
 	
-        ; load php wxwidgets module
-        extension=wxwidgets.so
+    ; load php wxwidgets module
+    extension=wxwidgets.so
 		
 If not, then enable dynamic loading on your php.ini usually on:
 		
-        /etc/php5/cli/php.ini
+    /etc/php5/cli/php.ini
 		
 modify enable_dl = off to enable_dl = on
 
@@ -79,14 +79,14 @@ First ensure you are able to build with the linux building instructions.
 Then in order to create a debian package you would need to first
 compile wxWidgets with configure as:
 	
-        ./configure --prefix=/opt/wxwidgets-php --enable-monolithic
-        make 
-        make install
+    ./configure --prefix=/opt/wxwidgets-php --enable-monolithic
+    make 
+    make install
 		
 After that, copy /opt/wxwidgets-php into the debian directory on the 
 wxphp source tree, and at the wxphp source tree root execute:
 
-        dpkg-buildpackage
+    dpkg-buildpackage
 		
 That should take care of building and creating a deb package. We aren't
 using upstream wxWidgets packages since they are sometimes compiled 
