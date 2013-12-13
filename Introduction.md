@@ -1,0 +1,93 @@
+wxPHP is a binding to build cross-platform software with rich native GUI's using the combined power of the PHP language and the wxWidgets library.
+
+To use wxPHP you need to download a build for your operating system or compile the source as the building instructions describe.
+
+Once you have the wxPHP extension file place it on the ext directory of your PHP installation. To automatically load the extension each time php is run you can add the following lines into the php.ini file:
+
+    ; load php wxwidgets module
+    extension=wxwidgets.so
+
+On windows this would look like this:
+
+    ; load php wxwidgets module
+    extension=php_wxwidgets.dll
+
+## Structure of a wxPHP application
+Create a file named myapp.php and add the code below.
+
+```php
+<?php
+
+class mainFrame extends wxFrame
+{
+  function onQuit()
+  {
+    $this->Destroy();
+  }
+
+  function onAbout()
+  {
+    $dlg = new wxMessageDialog($this,
+    "Welcome to wxPHP!!\nBased on wxWidgets 3.0.0\n\nThis is a minimal wxPHP sample!",
+    "About box...",wxICON_INFORMATION);
+
+    $dlg->ShowModal();
+  }
+
+  function mainFrame()
+  {
+     parent::__construct(null ,null,"Minimal wxPHP App",wxDefaultPosition, new wxSize(350,260));
+
+     $mb = new wxMenuBar();
+
+     $mn = new wxMenu();
+     $mn->Append(2,"E&xit","Quit this program");
+     $mb->Append($mn,"&File");
+
+     $mn = new wxMenu();
+     $mn->AppendCheckItem(4,"&About...","Show about dialog");
+     $mb->Append($mn,"&Help");
+
+     $this->SetMenuBar($mb);
+
+     $scite = new wxStyledTextCtrl($this);
+
+     $sbar = $this->CreateStatusBar(2);
+     $sbar->SetStatusText("Welcome to wxPHP...");
+
+     $this->Connect(2,wxEVT_COMMAND_MENU_SELECTED,array($this,"onQuit"));
+     $this->Connect(4,wxEVT_COMMAND_MENU_SELECTED,array($this,"onAbout"));
+  }
+}
+
+class myApp extends wxApp 
+{
+  function OnInit()
+  {
+    $this->mf = new mainFrame();
+    $this->mf->Show();
+
+    return 0;
+  }
+
+  function OnExit()
+  {
+    return 0;
+  }
+}
+
+$xt = new myApp();
+wxApp::SetInstance($xt);
+wxEntry();	
+
+?>
+```
+## Running the application
+
+After adding the above code to the file, in your command prompt cd in to the directory where the myapp.php file resides and execute php myapp.php.
+
+### Windows
+
+if you use the wxphp windows installer go to the start menu, open the wxphp prompt, and execute wxphp myapp.php
+
+General Note: If your command prompt tells you that php was not found then you need to add the path to php binaries into the PATH environment variable.
