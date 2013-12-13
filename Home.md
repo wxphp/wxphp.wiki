@@ -1,3 +1,4 @@
+# (Work in progress, help appreciated)
 ### Using wxPHP
 
 * [Introduction](https://github.com/wxphp/wxphp/wiki/introduction) - Small tutorial on how to use wxPHP
