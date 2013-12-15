@@ -69,7 +69,7 @@ Some classes of wxWidgets where replaced with php native data types to make the 
 
 ### Global objects
 
-Objects which are declared globally on the wxWidgets library are binded on wxPHP as global constants. This is to be able to call them without adding the dollar sign. One example of this would be wxNORMAL_FONT which in wxWidgets is an object of the type wxFont. In PHP there isn't official support for constants of objects since it doesn't make sense after all. So doing something like will fail:
+Objects which are declared globally on the wxWidgets library are binded on wxPHP as global constants. This is to be able to call them without adding the dollar sign. One example of this would be wxNORMAL_FONT which in wxWidgets is an object of the type wxFont. In PHP there isn't official support for constants of objects since it doesn't make sense after all. So doing something like this will fail:
 
 ```php
 <?php
