@@ -7,7 +7,7 @@ Statically linking is a good idea to package wxphp into rmp/deb files without de
 **Compile wxWidgets with -fPIC**
 
     CFLAGS="-fPIC -O2 -Wall -W" CXXFLAGS="-fPIC -O2" \
-    ../configure --prefix=/opt/wxWidgets-static --disable-shared --enable-monolithic
+    ./configure --prefix=/opt/wxWidgets-static --disable-shared --enable-monolithic
 
 **Run the generated wxphp configure script with custom ld flags**
 
