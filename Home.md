@@ -18,8 +18,8 @@ In order to contribute to the project or help make packages for different distri
 ### Development
 
 * [Introduction](https://github.com/wxphp/wxphp/wiki/Development-Introduction)
+* [Code Generator](https://github.com/wxphp/wxphp/wiki/Development-Code-Generator)
 * Binding Utility - Describes how to use the GUI binding utility to enable class methods selectively.
-* Code Generator - How the code generator works
 
 ### wxPHP Class Reference
 
