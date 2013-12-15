@@ -17,7 +17,7 @@ In order to contribute to the project or help make packages for different distri
 
 ### Development
 
-* [Introduction](https://github.com/wxphp/wxphp/wiki/Development-Introduction) - Declarations needed to auto-generate wxPHP extension code
+* [Introduction](https://github.com/wxphp/wxphp/wiki/Development-Introduction)
 * Binding Utility - Describes how to use the GUI binding utility to enable class methods selectively.
 * Code Generator - How the code generator works
 
