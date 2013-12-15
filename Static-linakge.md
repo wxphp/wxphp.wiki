@@ -1,4 +1,4 @@
-Statically linking is a good idea to package wxphp into rmp/deb files without dependencies on third party wxGTK packages that may be incompatible. Since on wxWidgets is statically linked to the wxPHP by library by default this page will just discuss how to do it on Linux/Unix/MacOSX platforms. Before we start, on 64 bits static linking is impossible without the use of -fPIC, so here is the steps involved to achieve it.
+Statically linking is a good idea to package wxphp into rmp/deb files without dependencies on third party wxGTK packages that may be incompatible. Since on Windows wxWidgets is statically linked to the wxPHP by library by default this page will just discuss how to do it on Linux/Unix/MacOSX platforms. Before we start, on 64 bits static linking is impossible without the use of -fPIC, so here is the steps involved to achieve it.
 
 ### Linking statically to wxWidgets on Linux/Unix/MacOSX
 
