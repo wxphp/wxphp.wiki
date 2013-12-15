@@ -1,0 +1,86 @@
+### Application Initialization
+
+Initializing a wxPHP application can be done by extending the wxApp class and calling wxApp::SetInstance($mycustomapp) followed by wxEntry();
+
+**Example Code**
+
+```php
+<?php 
+class SomeDialog extends wxFrame 
+{
+	function __construct( $parent=null ){
+		parent::__construct( $parent, wxID_ANY);
+		//Your code here...
+	}
+}
+
+//Application initialization start point
+class MyApp extends wxApp 
+{
+	function OnInit()
+	{
+		$this->frm = new SomeDialog();
+		$this->frm->Show();
+		
+		return true;
+	}
+	
+	function OnExit()
+	{
+		return 0;
+	}
+}
+
+$soundapp = new myApp();
+wxApp::SetInstance($soundapp);
+wxEntry();
+```
+
+### Data types
+
+Some classes of wxWidgets where replaced with php native data types to make the library more integrated into PHP. You should always check the wxPHP [reference pages](http://wxphp.org/reference/index.html) since they will tell you which data types are accepted on each methods and functions. Basically this classes are:
+
+* wxArrayString - PHP array, for example:
+
+    ```php
+    <?php
+    $aboutdialog = new wxAboutDialogInfo();
+    $aboutdialog->SetDevelopers(array("John", "Peter"));
+    ?>
+    ```
+
+* wxDateTime - Timestamp integer, for exampe:
+
+    ```php
+    <?php
+    $datepicker = new wxDatePickerCtrl();
+    $datepicker->SetValue(time());
+    ?>
+    ```
+
+* wxString - PHP string, for example:
+
+    ```php
+    <?php
+    $aboutdialog = new wxAboutDialogInfo();
+    $aboutdialog->AddArtist("Peter");
+    ?>
+    ```
+
+### Global objects
+
+Objects which are declared globally on the wxWidgets library are binding on wxPHP as global constants. This is to be able to call them without adding the dollar sign. One example of this would be wxNORMAL_FONT which in wxWidgets is an object of the type wxFont. In PHP there isn't official support for constants of objects since it doesn't make sense after all. So doing something like will fail:
+
+```php
+<?php
+$pointsize = wxNORMAL_FONT->GetPointSize();
+?>
+```
+
+Instead, you would need to use a custom function we added to the library which is called wxC2D. This function converts constants into dynamic objects. So the previous code would look like this:
+
+```php
+<?php
+$pointsize = wxC2D(wxNORMAL_FONT)->GetPointSize();
+?>
+```
