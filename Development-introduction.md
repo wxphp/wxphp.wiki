@@ -21,4 +21,4 @@ After running xml_parser.php some json files will be generated on the json dir, 
     class_groups.json, enums.json, includes.json, class_variables.json,
     functions.json
 
-NOTE: For some other details check the README file on the xml, json and tools directories.
+NOTE: For some other details check the README file on the [xml](https://github.com/wxphp/wxphp/tree/master/xml/README), [json](https://github.com/wxphp/wxphp/blob/master/json/README) and [tools](https://github.com/wxphp/wxphp/blob/master/tools/README) directories.
