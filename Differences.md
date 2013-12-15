@@ -38,7 +38,7 @@ wxEntry();
 
 ### Data types
 
-Some classes of wxWidgets where replaced with php native data types to make the library more integrated into PHP. You should always check the wxPHP [reference pages](http://wxphp.org/reference/index.html) since they will tell you which data types are accepted on each methods and functions. Basically this classes are:
+Some classes of wxWidgets where replaced with php native data types to make the library more integrated into PHP. You should always check the wxPHP [reference pages](http://wxphp.org/reference/index.html) since they will tell you which data types are accepted on each methods and functions. Basically these classes are:
 
 * wxArrayString - PHP array, for example:
 
