@@ -5,6 +5,7 @@ wxPHP stands for "wxWidgets for PHP" and it is a binding for the great cross-pla
 ### Using wxPHP
 
 * [Introduction](https://github.com/wxphp/wxphp/wiki/introduction) - Small tutorial on how to use wxPHP
+* [Differences](https://github.com/wxphp/wxphp/wiki/differences) - Differences of wxPHP and wxWidgets
 
 ### Building from source
 
