@@ -25,7 +25,7 @@ choice or svn checkout with:
 file results on compilation errors under linux, since file line endings 
 are formatted for windows.
 	
-    svn checkout http://svn.wxwidgets.org/svn/wx/wxWidgets/tags/WX_2_9_4 wxWidgets
+    svn checkout http://svn.wxwidgets.org/svn/wx/wxWidgets/tags/WX_3_0_0 wxWidgets
 
 *NOTE: Currently we have tested with wxWidgets 3.0.0 version.*
 	
@@ -95,5 +95,5 @@ wxphp source tree, and at the wxphp source tree root execute:
 		
 That should take care of building and creating a deb package. We aren't
 using upstream wxWidgets packages since they are sometimes compiled 
-with less features and there aren't 2.9.4 packages of wxWidgets available
+with less features and there aren't 3.0.0 packages of wxWidgets available
 on ubuntu or debian repositories.
