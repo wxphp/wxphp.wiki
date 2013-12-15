@@ -84,3 +84,14 @@ Instead, you would need to use a custom function we added to the library which i
 $pointsize = wxC2D(wxNORMAL_FONT)->GetPointSize();
 ?>
 ```
+
+### Conflicting Method Names
+
+Some wxWidgets method names conflict with PHP reserved keywords, so they were renamed by appending the word "Method" to them as follows:
+
+* Clone -> CloneMethod
+* Exit -> ExitMethod
+* Print -> PrintMethod
+* Break -> BreakMethod
+* New -> NewMethod
+* Xor -> XorMethod
