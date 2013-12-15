@@ -31,8 +31,8 @@ class MyApp extends wxApp
 	}
 }
 
-$soundapp = new myApp();
-wxApp::SetInstance($soundapp);
+$customapp = new MyApp();
+wxApp::SetInstance($customapp);
 wxEntry();
 ```
 
