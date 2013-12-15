@@ -22,8 +22,9 @@ In order to contribute to the project or help make packages for different distri
 
 ### wxPHP Class Reference
 
-To know which wxWidget components or classes are enabled on the wxPHP binding visit the reference pages this pages will be updated (regenerated) each time new classes are available to wxPHP.
-wxWidgets Documentation
+To know which wxWidget components or classes are enabled on the wxPHP binding visit the [reference pages](http://wxphp.org/reference/index.html) this pages will be updated (regenerated) each time new classes are available to wxPHP.
+
+### wxWidgets Documentation
 
 To get to know more about wxWidgets framework visit the official page http://www.wxwidgets.org/docs/
 
