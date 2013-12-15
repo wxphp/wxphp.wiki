@@ -1,3 +1,8 @@
+* [Application Initialization](#application-initialization)
+* [Data Types](#data-types)
+* [Global Objects](#global-objects)
+* [Conflicting Method Names](#conflicting-method-names)
+
 ### Application Initialization
 
 Initializing a wxPHP application can be done by extending the wxApp class and calling wxApp::SetInstance($mycustomapp) followed by wxEntry();
@@ -36,7 +41,7 @@ wxApp::SetInstance($customapp);
 wxEntry();
 ```
 
-### Data types
+### Data Types
 
 Some classes of wxWidgets where replaced with php native data types to make the library more integrated into PHP. You should always check the wxPHP [reference pages](http://wxphp.org/reference/index.html) since they will tell you which data types are accepted on each methods and functions. Basically these classes are:
 
@@ -67,7 +72,7 @@ Some classes of wxWidgets where replaced with php native data types to make the 
     ?>
     ```
 
-### Global objects
+### Global Objects
 
 Objects which are declared globally on the wxWidgets library are binded on wxPHP as global constants. This is to be able to call them without adding the dollar sign. One example of this would be wxNORMAL_FONT which in wxWidgets is an object of the type wxFont. In PHP there isn't official support for constants of objects since it doesn't make sense after all. So doing something like this will fail:
 
