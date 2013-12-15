@@ -1,7 +1,7 @@
-* [Application Initialization](#application-initialization)
-* [Data Types](#data-types)
-* [Global Objects](#global-objects)
-* [Conflicting Method Names](#conflicting-method-names)
+* [Application Initialization](https://github.com/wxphp/wxphp/wiki/Differences#application-initialization)
+* [Data Types](https://github.com/wxphp/wxphp/wiki/Differences#data-types)
+* [Global Objects](https://github.com/wxphp/wxphp/wiki/Differences#global-objects)
+* [Conflicting Method Names](https://github.com/wxphp/wxphp/wiki/Differences#conflicting-method-names)
 
 ### Application Initialization
 
