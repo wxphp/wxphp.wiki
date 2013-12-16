@@ -83,11 +83,11 @@ modify enable_dl = off to enable_dl = on
 Before creating a deb package you need the following dependencies to
 be satisfied:
 
-	* php5-dev
-	* git
-	* libwebkitgtk-dev
-	* libgconf2-dev
-	* libgstreamer0.10-dev
+    * php5-dev
+    * git
+    * libwebkitgtk-dev
+    * libgconf2-dev
+    * libgstreamer0.10-dev
 		
 On the root wxphp source tree execute:
 
