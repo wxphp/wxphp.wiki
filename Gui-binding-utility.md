@@ -10,4 +10,4 @@ The script gets all the class definitions from the full_classes_set.json which i
 
 After you finish making the changes you want, save them and copy the classes.json file from tools/source_maker/class_selector to the root json directory. Now you are ready to regenerate the code for compilation with your new changes.
 
-*Note: you may also use the build.sh script to automate the process.*
+*Note: you may also use the build.sh script on the root source directory of wxPHP to automate the process.*
