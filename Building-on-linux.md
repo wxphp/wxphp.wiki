@@ -97,3 +97,22 @@ That should take care of building and creating a deb package. We aren't
 using upstream wxWidgets packages since they are sometimes compiled 
 with less features and there aren't 3.0.0 packages of wxWidgets available
 on ubuntu or debian repositories.
+
+## Creating an ArchLinux Package.
+
+A PKGBUILD file was submitted to the archlinux user repository which you can install with a package manager that supports aur like [yaourt](https://wiki.archlinux.org/index.php/yaourt). Installing with yaourt would be something like this:
+
+    yaourt -S php-wxwidgets-git
+
+You could also download the [PKGBUILD](https://github.com/wxphp/wxphp/blob/master/PKGBUILD) from this wxPHP github repo and place it on a directory like /home/youruser/wxphp, leaving you with the simple structure as follows:
+
+    /home/youruser/wxphp
+        PKGBUILD
+
+Once you have the empty wxphp directory with the PKGBUILD on it do as follows:
+
+    cd wxphp
+    makepkg
+    sudo pacman -U php-wxwidgets-git-version.xz.pkg
+
+*Note: The PKGBUILD will take care of downloading wxWidgets and wxPHP source files so you don't have to download anything else.*
