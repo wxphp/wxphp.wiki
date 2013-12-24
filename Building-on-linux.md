@@ -88,6 +88,10 @@ be satisfied:
   * libwebkitgtk-dev
   * libgconf2-dev
   * libgstreamer0.10-dev
+
+To build the package you need the dpkg development tools. You can install it by typing:
+
+        sudo apt-get install dpkg-dev
 		
 On the root wxphp source tree execute:
 
