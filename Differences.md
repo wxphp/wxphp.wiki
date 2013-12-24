@@ -100,3 +100,4 @@ Some wxWidgets method names conflict with PHP reserved keywords, so they were re
 * Break -> BreakMethod
 * New -> NewMethod
 * Xor -> XorMethod
+* Yield -> YieldMethod
