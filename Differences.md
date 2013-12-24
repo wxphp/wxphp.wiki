@@ -1,7 +1,18 @@
+* [Version Scheme](https://github.com/wxphp/wxphp/wiki/Differences#version-scheme)
 * [Application Initialization](https://github.com/wxphp/wxphp/wiki/Differences#application-initialization)
 * [Data Types](https://github.com/wxphp/wxphp/wiki/Differences#data-types)
 * [Global Objects](https://github.com/wxphp/wxphp/wiki/Differences#global-objects)
 * [Conflicting Method Names](https://github.com/wxphp/wxphp/wiki/Differences#conflicting-method-names)
+
+### Version Scheme
+
+The wxPHP version consist of 4 numbers instead of 3 like wxWidgets does. This version number looks as follows:
+
+    3.0.0.0
+
+The first 3 numbers reflect the wxWidgets version being used by wxPHP while the last number is used to identify the wxPHP revision. If changes or fixes are added to wxPHP the last number will be increased. For example:
+
+    3.0.0.1
 
 ### Application Initialization
 
