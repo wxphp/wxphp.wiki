@@ -91,11 +91,11 @@ be satisfied:
 
 To build the package you need the dpkg development tools. You can install it by typing:
 
-        sudo apt-get install dpkg-dev
+    sudo apt-get install dpkg-dev
 		
 On the root wxphp source tree execute:
 
-	dpkg-buildpackage
+    dpkg-buildpackage
 		
 That should take care of building and creating a deb package. We aren't
 using upstream wxWidgets packages since they are sometimes compiled 
