@@ -107,28 +107,28 @@ work with any 5.3.x - 5.5.x version of php*
         c:\php-sdk\bin
         c:\php-sdk\script
 
-5. Preare for building 
+5. Prepare for building 
 
   On Visual C++ 2008, open the Windows SDK 6.1 CMD Shell and do the following:
         
+        setenv /release /x86 /xp
         cd c:\php-sdk\
         bin\phpsdk_setvars.bat
         bin\phpsdk_buildtree.bat phpdev
 
   On Visual C++ 2012, open the Windows SDK 6.1 CMD Shell and do the following:
         
-        setenv /release /x86 /xp
         cd c:\php-sdk\
         bin\phpsdk_setvars.bat
         bin\phpsdk_buildtree.bat phpdev
 		
 6. Extract the php source files and place them on:
 	
-        c:\php-sdk\php53dev\vc9\x86\php5.x.x
+        c:\php-sdk\phpdev\vc9\x86\php5.x.x
 
 7. Install additional dependencies (Optional)
 
-  On the c:\php-sdk\php53dev\vc9\x86 directory you will see a folder called deps, there you can place additional  libraries required to build some of the php extensions which you find for your PHP specific version on [http://windows.php.net/downloads/php-sdk/](http://windows.php.net/downloads/php-sdk/)
+  On the c:\php-sdk\phpdev\vc9\x86 directory you will see a folder called deps, there you can place additional  libraries required to build some of the php extensions which you find for your PHP specific version on [http://windows.php.net/downloads/php-sdk/](http://windows.php.net/downloads/php-sdk/)
 
 8. PHP Source Changes
 
@@ -202,11 +202,12 @@ work with any 5.3.x - 5.5.x version of php*
 	
 2. Put the source code in the ext folder of your php build folder:
 	
-        c:\php-sdk\php53dev\vc9\x86\php5.x.x\ext\wxwidgets
+        c:\php-sdk\phpdev\vc9\x86\php5.x.x\ext\wxwidgets
 		
 3. On your currently opened development command prompt:
 	
         cd c:\php-sdk\phpdev\vc9\x86\php5.x.x
+        nmake clean
         buildconf --force
         configure --disable-all --disable-zts --enable-cli --enable-cli-win32 --with-wxwidgets=C:\wxWidgets_installation_path
         nmake
