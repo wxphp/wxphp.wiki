@@ -21,7 +21,7 @@ Overall requirements
   [7 Zip](https://sourceforge.net/projects/wxwindows/files/3.0.0/wxWidgets-3.0.0.7z/download) or
   [Zip](https://sourceforge.net/projects/wxwindows/files/3.0.0/wxWidgets-3.0.0.zip/download)
 
-2. Enable wxPosScriptDC
+2. Enable wxPostScriptDC
 
   On wxWidgets source directory open:
 	
