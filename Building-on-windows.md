@@ -198,7 +198,7 @@ work with any 5.3.x - 5.5.x version of php*
 
 1. Get wxPHP sources:
 		
-        git clone git@github.com:wxphp/wxphp.git wxphp
+        git clone git@github.com:wxphp/wxphp.git wxwidgets
 	
 2. Put the source code in the ext folder of your php build folder:
 	
