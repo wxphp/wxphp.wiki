@@ -2,7 +2,7 @@
 
 When building with PHP 5.3 - 5.4
 * Windows SDK 6.1 [Web Setup](http://www.microsoft.com/download/en/details.aspx?displaylang=en&id=11310) or [DVD ISO](http://www.microsoft.com/downloads/details.aspx?FamilyId=F26B1AA4-741A-433A-9BE5-FA919850BDBF&displaylang=en)
-* [Visual C++ 2010 Express Edition](http://www.microsoft.com/visualstudio/en-us/products/2008-editions/express)
+* [Visual C++ 2008 Express Edition](http://www.microsoft.com/visualstudio/en-us/products/2008-editions/express)
 
 When building PHP 5.5
 * [Visual C++ 2012 Express Edition](http://www.microsoft.com/en-us/download/details.aspx?id=34673)
