@@ -224,3 +224,19 @@ add the following lines to the end of your php.ini:
 	
         [PHP_WXWIDGETS]
         extension=php_wxwidgets.dll
+
+### Create Setup File with Inno Setup
+
+Theres a inno script that is distributed with the sources so you can create your own setup file or help the project by building development snapshots. In order to create the setup you will need to install inno setup and the inno script preprocessor. You can download the [inno setup pack](http://www.jrsoftware.org/isdl.php#qsp) installer which includes everything you will need.
+
+1. Download an official [precompiled package of php for windows](http://windows.php.net/download/) that matches your current build.
+
+2. Extract the php zip file and rename the containing folder to "php". Then place it inside: c:\php-sdk\phpdev\vc9\x86\php5.x.x\ext\wxwidgets\tools\inno_setup\
+
+3. Copy php.exe, php-win.exe and php_wxwidgets.dll you just built into the php directory you just copied into the inno_setup directory.
+
+4. Place php_wxwidgets.dll into the *ext* directory and rename php.exe into wxphp.exe and php-win.exe into wxphp.exe. (If you want the executables to have the wxphp icon you must build with the wxphp icon replacing original php one which is stored inside win32\build\php.ico at the php source root directory)
+
+5. Open script.iss with inno setup or by double clicking the file and press compile. After it finishes you should see a wxphp-x.x.x.x.exe file inside the inno_setup script.
+
+Thats all :)
