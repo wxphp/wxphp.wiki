@@ -237,6 +237,6 @@ Theres a inno script that is distributed with the sources so you can create your
 
 4. Place php_wxwidgets.dll into the *ext* directory and rename php.exe into wxphp.exe and php-win.exe into wxphp.exe. (If you want the executables to have the wxphp icon you must build with the wxphp icon replacing original php one which is stored inside win32\build\php.ico at the php source root directory)
 
-5. Open script.iss with inno setup or by double clicking the file and press compile. After it finishes you should see a wxphp-x.x.x.x.exe file inside the inno_setup script.
+5. Open script.iss with inno setup or by double clicking the file and press compile. After it finishes you should see a wxphp-x.x.x.x.exe file inside the inno_setup directory.
 
 Thats all :)
