@@ -215,9 +215,9 @@ work with any 5.3.x - 5.5.x version of php*
 Copy the resulting php_wxwidgets.dll file on the Release directory 
 to the php extensions directory of your current PHP 5 VC9 X86 Non 
 Thread Safety setup. Also don't forget to replace your original php 
-executables with the one produced from this build since these new
+executables with the ones produced from this build since these new
 executables include wxWidgets resources required by some components
-as describer before on the PHP Source Changes step.
+as described before on the PHP Source Changes step.
 
 If you want the wxWidget extension to be automatically loaded, 
 add the following lines to the end of your php.ini:
