@@ -89,7 +89,7 @@ Objects which are declared globally on the wxWidgets library are binded on wxPHP
 
 ```php
 <?php
-$pointsize = wxNORMAL_FONT->GetPointSize();
+$pointsize = wxNORMAL_FONT->GetPointSize(); //Wrong!
 ?>
 ```
 
