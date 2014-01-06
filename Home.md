@@ -28,7 +28,7 @@ To know which wxWidget components or classes are enabled on the wxPHP binding vi
 
 ### wxWidgets Documentation
 
-To get to know more about wxWidgets framework visit the official page http://www.wxwidgets.org/docs/
+To learn more about wxWidgets visit the official documentation pages http://www.wxwidgets.org/docs/
 
 ### PHP Documentation
 
