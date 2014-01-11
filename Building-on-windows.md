@@ -124,7 +124,7 @@ work with any 5.3.x - 5.5.x version of php*
         bin\phpsdk_setvars.bat
         bin\phpsdk_buildtree.bat phpdev
 
-  On Visual C++ 2012, open the Windows SDK 6.1 CMD Shell and do the following:
+  On Visual C++ 2012, open VS2012 x86 Native Tools Command Prompt:
         
         cd c:\php-sdk\
         bin\phpsdk_setvars.bat
