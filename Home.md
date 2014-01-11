@@ -2,6 +2,8 @@
 
 wxPHP stands for "wxWidgets for PHP" and it is a binding for the great cross-platform library wxWidgets used to develop GUI applications. The purpose is to bring all the facilities available on PHP as easyness of programming to assist on the development of cross-platform desktop applications. The syntax used is very similar to the one used on original implementation of wxWidgets C++, making it easier for people already familiar with the library.
 
+_Note: The old wiki can be found at [wiki.wxphp.org](http://wiki.wxphp.org/), all articles on it should be ported to this one._
+
 ### Using wxPHP
 
 * [Introduction](https://github.com/wxphp/wxphp/wiki/introduction) - Small tutorial on how to use wxPHP
