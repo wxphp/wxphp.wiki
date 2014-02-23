@@ -16,7 +16,7 @@ Create a file named myapp.php and add the code below.
 ```php
 <?php
 
-class mainFrame extends wxFrame
+class MainFrame extends wxFrame
 {
   function onQuit()
   {
@@ -35,19 +35,19 @@ class mainFrame extends wxFrame
     $dlg->ShowModal();
   }
 
-  function mainFrame()
+  function __construct()
   {
-     parent::__construct(null ,null,"Minimal wxPHP App",wxDefaultPosition, new wxSize(350,260));
+     parent::__construct(null, null, "Minimal wxPHP App", wxDefaultPosition, new wxSize(350, 260));
 
      $mb = new wxMenuBar();
 
      $mn = new wxMenu();
-     $mn->Append(2,"E&xit","Quit this program");
-     $mb->Append($mn,"&File");
+     $mn->Append(2, "E&xit", "Quit this program");
+     $mb->Append($mn, "&File");
 
      $mn = new wxMenu();
-     $mn->AppendCheckItem(4,"&About...","Show about dialog");
-     $mb->Append($mn,"&Help");
+     $mn->AppendCheckItem(4, "&About...", "Show about dialog");
+     $mb->Append($mn, "&Help");
 
      $this->SetMenuBar($mb);
 
@@ -56,12 +56,12 @@ class mainFrame extends wxFrame
      $sbar = $this->CreateStatusBar(2);
      $sbar->SetStatusText("Welcome to wxPHP...");
 
-     $this->Connect(2,wxEVT_COMMAND_MENU_SELECTED,array($this,"onQuit"));
-     $this->Connect(4,wxEVT_COMMAND_MENU_SELECTED,array($this,"onAbout"));
+     $this->Connect(2, wxEVT_COMMAND_MENU_SELECTED, array($this,"onQuit"));
+     $this->Connect(4, wxEVT_COMMAND_MENU_SELECTED, array($this,"onAbout"));
   }
 }
 
-class myApp extends wxApp 
+class MyApp extends wxApp 
 {
   function OnInit()
   {
@@ -77,8 +77,8 @@ class myApp extends wxApp
   }
 }
 
-$xt = new myApp();
-wxApp::SetInstance($xt);
+$app = new MyApp();
+wxApp::SetInstance($app);
 wxEntry();	
 
 ?>
