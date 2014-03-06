@@ -85,13 +85,13 @@ wxEntry();
 ```
 ## Running the application
 
-After adding the above code to the file, in your command prompt cd in to the directory where the myapp.php file resides and execute 
+After adding the above code to the file, in your command prompt cd in to the directory where the myapp.php file resides and execute:
 
-    php myapp.php.
+    php myapp.php
 
 ### Windows
 
-if you use the wxphp windows installer go to the start menu, open the wxphp prompt, and execute 
+if you use the wxphp windows installer go to the start menu, open the wxphp prompt, and execute:
 
     wxphp myapp.php
 
