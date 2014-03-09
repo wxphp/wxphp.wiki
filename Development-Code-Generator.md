@@ -4,6 +4,6 @@ It starts by decoding all json files and cleaning methods with unsupported param
 
 After generating the classes binding code it generates binding code to the global wxWidgets functions and store them on functions.cpp. Then it populates the files on source_templates directory with all the code needed to initialize each binded class, function, global variable, etc... At the final stage, it uses the config_templates directory to retrieve the configuration files skeleton and populate it with the list of files that need to be compiled.
 
-Use the go.sh/bat utility script to automate some of the steps necessary or build.sh script on the wxPHP root directory (linux only) to automate installation of the extension.
+Use the go.sh/bat utility script to automate some of the steps necessary or regen.sh script on the wxPHP root directory.
 
 NOTE: For more information about the code generator check the README file on tools/source_maker directory.
