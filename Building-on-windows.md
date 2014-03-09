@@ -11,7 +11,7 @@ Overall requirements
 * wxWidgets 3.0.0
 * PHP5 Sources
 * wxPHP source code
-* Read the README_MSW
+* Read the README_MSW.txt
 
 
 ### Download and install wxWidgets 3.0.0
@@ -202,7 +202,7 @@ work with any 5.3.x - 5.5.x version of php*
 
 ### Compile wxPHP
 
-*Note: Make sure to read the README_MSW for some compilation and linking fixes which are also detailed on this page*
+*Note: Make sure to read the README_MSW.txt for some compilation and linking fixes which are also detailed on this page*
 
 1. Get wxPHP sources:
 		
