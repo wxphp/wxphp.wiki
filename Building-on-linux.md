@@ -18,6 +18,10 @@ development files on linux platforms:
 
     sudo apt-get install libgconf2-dev libgstreamer0.10-dev libgstreamer-plugins-base0.10-dev
 
+For fedora users all the dependencies should be resolved with the following:
+
+    yum install webkitgtk-devel gstreamer-devel gstreamer-plugins-base-devel
+
 Download wxWidgets tar file and uncompress it on your directory of 
 choice or svn checkout with:
 
