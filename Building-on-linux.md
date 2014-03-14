@@ -20,7 +20,7 @@ development files on linux platforms:
 
 For fedora users all the dependencies should be resolved with the following:
 
-    yum install webkitgtk-devel gstreamer-devel gstreamer-plugins-base-devel
+    yum install GConf2-devel webkitgtk-devel gstreamer-devel gstreamer-plugins-base-devel
 
 Download wxWidgets tar file and uncompress it on your directory of 
 choice or svn checkout with:
