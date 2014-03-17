@@ -11,11 +11,11 @@ On the tools directory you will find the script on charge of parsing the xml fil
     cd docs\doxygen
     ./regen.sh xml
 
-This will produce hundreds of xml files that constitute the wxWidgets documentation. You would need to copy all the files on out/xml to the xml directory on the root directory of wxPHP. Then you will need to run the xml_parser from the sources root directory of wxPHP as follows:
+This will produce hundreds of xml files that constitute the wxWidgets documentation. You would need to copy all the files on out/xml to the xml directory on the root directory of wxPHP. Then you will need to run the json_generator from the sources root directory of wxPHP as follows:
 
-php tools/xml_parser.php
+php tools/json_generator.php
 
-After running xml_parser.php some json files will be generated on the json dir, this files are:
+After running json_generator.php some json files will be generated on the json dir, this files are:
 
     classes.json, consts.json, global_variables.json, typedef.json
     class_groups.json, enums.json, includes.json, class_variables.json,
