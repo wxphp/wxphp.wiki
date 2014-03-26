@@ -22,33 +22,51 @@ Initializing a wxPHP application can be done by extending the wxApp class and ca
 
 ```php
 <?php 
-class SomeDialog extends wxFrame 
+class SomeWindow extends wxFrame 
 {
-	function __construct( $parent=null ){
-		parent::__construct( $parent, wxID_ANY);
-		//Your code here...
-	}
+    function __construct( $parent=null ){
+        parent::__construct( $parent, wxID_ANY);
+        //Your code here...
+    }
 }
 
 //Application initialization start point
 class MyApp extends wxApp 
 {
-	function OnInit()
-	{
-		$this->frm = new SomeDialog();
-		$this->frm->Show();
+    function OnInit()
+    {
+        $this->frame = new SomeWindow();
+        $this->frame->Show();
 		
-		return true;
-	}
+        return true;
+    }
 	
-	function OnExit()
-	{
-		return 0;
-	}
+    function OnExit()
+    {
+        return 0;
+    }
 }
 
 $customapp = new MyApp();
 wxApp::SetInstance($customapp);
+wxEntry();
+```
+
+Also, as of version 3.0.0.1 you can initialize a wxphp application without the need to instantiate a wxApp object which reduces the amount of code needed as follows:
+
+```php
+<?php 
+class SomeWindow extends wxFrame 
+{
+    function __construct( $parent=null ){
+        parent::__construct( $parent, wxID_ANY);
+        //Your code here...
+    }
+}
+
+$frame = new SomeWindow();
+$frame->Show();
+
 wxEntry();
 ```
 
