@@ -80,7 +80,6 @@ Some classes of wxWidgets where replaced with php native data types to make the 
     <?php
     $aboutdialog = new wxAboutDialogInfo();
     $aboutdialog->SetDevelopers(array("John", "Peter"));
-    ?>
     ```
 
 * wxDateTime - Timestamp integer, for exampe:
@@ -89,7 +88,6 @@ Some classes of wxWidgets where replaced with php native data types to make the 
     <?php
     $datepicker = new wxDatePickerCtrl();
     $datepicker->SetValue(time());
-    ?>
     ```
 
 * wxString - PHP string, for example:
@@ -98,7 +96,6 @@ Some classes of wxWidgets where replaced with php native data types to make the 
     <?php
     $aboutdialog = new wxAboutDialogInfo();
     $aboutdialog->AddArtist("Peter");
-    ?>
     ```
 
 ### Global Objects
@@ -108,7 +105,6 @@ Objects which are declared globally on the wxWidgets library are binded on wxPHP
 ```php
 <?php
 $pointsize = wxNORMAL_FONT->GetPointSize(); //Wrong!
-?>
 ```
 
 Instead, you would need to use a custom function we added to the library which is called wxC2D. This function converts constants into dynamic objects. So the previous code would look like this:
@@ -116,7 +112,6 @@ Instead, you would need to use a custom function we added to the library which i
 ```php
 <?php
 $pointsize = wxC2D(wxNORMAL_FONT)->GetPointSize();
-?>
 ```
 
 ### Conflicting Method Names
