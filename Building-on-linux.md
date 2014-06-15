@@ -1,3 +1,15 @@
+### Automatic building
+
+Since v3.0.0.1 of wxPHP the configure script can automatically download wxWidgets, compile and link to it. So if you already have the required build environment the following steps would do:
+
+    cd wxphp.git
+    phpize
+    ./configure
+    make
+    sudo make install
+
+If you want to link an existing build of wxWidgets on your system or need to know the build dependencies as some more details, please check the steps below.
+
 ### Install C/C++ compilers and autoconf tools
 	
 Ubuntu and Debian based distros:
@@ -14,9 +26,9 @@ distros this could be done with:
     sudo apt-get install libwebkitgtk-dev
 
 Also wxMediaCtrl is binded so you need to install gconf and gstreamer 
-development files on linux platforms:
+development files on linux platforms, besides that the distro jpeg distribution is recommended instead of build-in one:
 
-    sudo apt-get install libgconf2-dev libgstreamer0.10-dev libgstreamer-plugins-base0.10-dev
+    sudo apt-get install libjpeg-dev libgconf2-dev libgstreamer0.10-dev libgstreamer-plugins-base0.10-dev
 
 For fedora users all the dependencies should be resolved with the following:
 
