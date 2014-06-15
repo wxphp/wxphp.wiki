@@ -91,6 +91,23 @@ Overall requirements
             virtual void DoLog(wxLogLevel level, const wchar_t *wzString, time_t t)
         );
 
+  Modify conflicting mode_t declaration on include/wx/filefn.h
+
+        #if defined(__VISUALC__) || defined(__DIGITALMARS__)
+            typedef int mode_t;
+        #endif
+
+  Previous code should end like
+
+        #ifndef PHP_WIN32
+            #if defined(__VISUALC__) || defined(__DIGITALMARS__)
+                typedef int mode_t;
+            #endif
+        #else
+            #define mode_t int
+        #endif
+
+
 ### Download and Install PHP sources
 
 *NOTE: Compilation has been tested against PHP 5.3 and 5.5 it should 
@@ -140,7 +157,7 @@ work with any 5.3.x - 5.5.x version of php*
 
 8. PHP Source Changes
 
-  mode_t is defined on wxWidgets and PHP at the same time which causes
+  (This change isn't needed anymore) mode_t is defined on wxWidgets and PHP at the same time which causes
   a re-declaration conflict to the compiler.
 
   Fix: On TSRM/tsrm_virtual_cwd.h substitute:
