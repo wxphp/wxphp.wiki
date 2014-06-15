@@ -2,6 +2,20 @@ The process of building on mac is the same as on linux the only
 differences are the way we configure wxWidgets build, as the applications
 needed. We have tested with the php version available on mac ports.
 
+### Automatic building
+
+Since v3.0.0.1 of wxPHP the configure script can automatically download wxWidgets, compile and link to it. So if you already have the required build environment the following steps would do:
+
+    cd wxphp.git
+    phpize
+    ./configure --enable-wxwidgets-macosx
+    make
+    sudo make install
+
+If you want to link an existing build of wxWidgets on your system or need to know the build dependencies as some more details, please check the steps below.
+
+---
+
 ### Requirements
     
 1. [Xcode (for a working compiling environment)](https://developer.apple.com/technologies/tools/)
