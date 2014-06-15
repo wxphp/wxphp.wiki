@@ -7,9 +7,9 @@ Since v3.0.0.1 of wxPHP the configure script can automatically download wxWidget
     ./configure
     make
     sudo make install
----
-If you want to link an existing build of wxWidgets on your system or need to know the build dependencies as some more details, please check the steps below.
 
+If you want to link an existing build of wxWidgets on your system or need to know the build dependencies as some more details, please check the steps below.
+---
 ### Install C/C++ compilers and autoconf tools
 	
 Ubuntu and Debian based distros:
