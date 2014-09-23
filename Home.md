@@ -36,3 +36,7 @@ To learn more about wxWidgets visit the official documentation pages http://www.
 ### PHP Documentation
 
 For reference and documentation of the PHP programming language visit http://php.net/
+
+### Other documentation
+
+Beginners Tutorial - [Procedural programming style using wxPHP](http://www.davekimble.org.au/wxphp/) by Dave Kimble
