@@ -16,7 +16,7 @@ In order to contribute to the project or help make packages for different distri
 * [Building on Linux](https://github.com/wxphp/wxphp/wiki/building-on-linux)
 * [Building on Windows](https://github.com/wxphp/wxphp/wiki/building-on-windows)
 * [Building on Mac OSX](https://github.com/wxphp/wxphp/wiki/building-on-macosx)
-* [Static Linkage](https://github.com/wxphp/wxphp/wiki/static-linakge)
+* [Static Linkage](https://github.com/wxphp/wxphp/wiki/static-linkage)
 * [Building latest version from source on Sabayon or Gentoo Linux](https://github.com/wxphp/wxphp/wiki/Building-latest-version-from-source-on-Sabayon---Gentoo-Linux)
 
 ### Development
