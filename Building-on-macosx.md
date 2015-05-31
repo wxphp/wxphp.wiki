@@ -8,7 +8,7 @@ Since v3.0.0.1 of wxPHP the configure script can automatically download wxWidget
 
     cd wxphp.git
     phpize
-    ./configure --enable-wxwidgets-macosx
+    ./configure 
     make
     sudo make install
 
