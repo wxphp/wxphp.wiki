@@ -10,6 +10,8 @@ On windows this would look like this:
     ; load php wxwidgets module
     extension=php_wxwidgets.dll
 
+**Note:** It isn't required to enable the wxwidgets extension on the php.ini if you downloaded one of the official packages, which include a **wxphp** launcher with the wxwidgets extension enabled by default.
+
 ## Structure of a wxPHP application
 Create a file named myapp.php and add the code below.
 
@@ -84,7 +86,7 @@ wxEntry();
 ?>
 ```
 
-As of version 3.0.0.1 of wxPHP the use of wxApp to initialize an application is optional so previous code would look as follows:
+As of version 3.0.0.1 of wxPHP the use of wxApp to initialize an application is optional (at least under linux), so previous code would look as follows:
 ```php
 <?php
 
@@ -145,6 +147,10 @@ wxEntry();
 After adding the above code to the file, in your command prompt cd in to the directory where the myapp.php file resides and execute:
 
     php myapp.php
+
+Or, if you installed from one of the official packages, a wxphp script should be available which executes wxphp scripts correctly without the need to enable the wxwidgets library on the php.ini file.
+
+    wxphp myapp.php
 
 ### Windows
 
