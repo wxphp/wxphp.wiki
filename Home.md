@@ -39,4 +39,4 @@ For reference and documentation of the PHP programming language visit http://php
 
 ### Other documentation
 
-Beginners Tutorial - [Procedural programming style using wxPHP](http://www.davekimble.org.au/wxphp/) by Dave Kimble
+Beginners Tutorial - [Procedural programming style using wxPHP](https://www.davekimble.net/wxphp/) by Dave Kimble
